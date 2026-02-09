@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeStore | Modern E-commerce</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --accent: #f59e0b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            overflow-x: hidden;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary);
+            animation: fadeInDown 0.8s ease;
+        }
+
+        .nav-links li {
+            display: inline-block;
+            margin: 0 20px;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('./cover-img.webp');
+            background-size:cover;
+            color: white;
+            clip-path: ellipse(150% 100% at 50% 0%);
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            animation: zoomIn 1s ease;
+        }
+
+        /* --- Automatic Card Slider --- */
+        .slider-container {
+            padding: 50px 5%;
+            overflow-x: auto;
+            background: white;
+        }
+
+        .slider-title {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2rem;
+        }
+
+        .slider-track {
+            display: flex;
+            width: max-content;
+        }
+
+        .product-card {
+            width: 230px;
+            margin: 0 10px;
+            background: white;
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            text-align: center;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            border: 1px solid var(--primary);
+        }
+
+        .product-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* --- Animations --- */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes zoomIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav style="background-color: gray;">
+        <div class="logo" style="display: flex; width: 500px;">
+           <a style="width: 300px; display: flex;" href="#"> <img src="./Logo.jpeg" width="50px" alt="">
+        <h1 style="font-size: large; color: white; text-align: center; margin: auto; margin-left: 5px;">Darpan Pancholi</h1>    
+    </a>    
+    </div>
+            <ul class="nav-links" style="display: none;">
+            <li>Home</li>
+            <li>Shop</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Elevate Your Style</h1>
+            <p>Discover the latest trends in premium fashion.</p>
+        </div>
+    </section>
+
+    <h2 class="slider-title">Featured Collections</h2>
+    <section class="slider-container">
+        <div class="slider-track">
+            <div class="product-card">
+                <img src="./WhatsApp Image 2026-02-09 at 13.03.04.jpeg" alt="Product">
+                <h3>Black Phenyl 500 Ml</h3>
+                <p>MRP:95</p>
+            </div>
+            <div class="product-card">
+                <img src="./Bathroom Cleaner 500 Ml 95 MRP.jpg" alt="Product">
+                <h3>Bathroom Cleaner 500 Ml</h3>
+                <p>MRP:95</p>
+            </div>
+            <div class="product-card">
+                <img src="./500 Ml hadn wash Gel.jpg" alt="Product">
+                <h3>500 Ml hadn wash Gel</h3>
+                <p>MRP:185</p>
+            </div>
+            <div class="product-card">
+                <img src="./250 Ml Dish Wash Gel MRP 50.jpg" alt="Product">
+                <h3>250 Ml Dish Wash Gel</h3>
+                <p>MRP:50</p>
+            </div>
+            <div class="product-card">
+                <img src="./Rose Flavour Floor cleaner 500 Ml  95 MRP.jpg" alt="Product">
+                <h3>Rose Flavour Floor cleaner 500 Ml</h3>
+                <p>MRP:95</p>
+            </div>
+            <div class="product-card">
+                <img src="./Toilet cleaner 500 ml  85 rupees.jpg" alt="Product">
+                <h3>Toilet cleaner 500 ml</h3>
+                <p>MRP:85</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <script>
+        const sliderContainer = document.querySelector('.slider-container');
+        const sliderTrack = document.querySelector('.slider-track');
+        let autoScrollInterval;
+
+        // --- Create a seamless loop by duplicating cards ---
+        const cards = Array.from(sliderTrack.children);
+        cards.forEach(card => {
+            const clone = card.cloneNode(true);
+            sliderTrack.appendChild(clone);
+        });
+
+        // Function to start the automatic scrolling
+        const startAutoScroll = () => {
+            // Clear any existing interval to prevent duplicates
+            clearInterval(autoScrollInterval);
+            
+            autoScrollInterval = setInterval(() => {
+                // The point where the original items end and the cloned items begin
+                const scrollEndPoint = sliderTrack.scrollWidth / 2;
+                // If we've scrolled past the original items, silently reset to the start
+                if (sliderContainer.scrollLeft >= scrollEndPoint) {
+                    sliderContainer.scrollLeft = 0;
+                } else {
+                    // Otherwise, scroll to the right by 1 pixel
+                    sliderContainer.scrollLeft += 1;
+                }
+            }, 25); // Adjust this value to change scroll speed (lower is faster)
+        };
+
+        // Function to stop the automatic scrolling
+        const stopAutoScroll = () => {
+            clearInterval(autoScrollInterval);
+        };
+
+        // Listen for mouse wheel events for manual scrolling
+        sliderContainer.addEventListener('wheel', (evt) => {
+            evt.preventDefault(); // Prevent page from scrolling vertically
+            sliderContainer.scrollLeft += evt.deltaY;
+        });
+
+        // Pause auto-scroll on hover, and resume when the mouse leaves
+        sliderContainer.addEventListener('mouseenter', stopAutoScroll);
+        sliderContainer.addEventListener('mouseleave', startAutoScroll);
+
+        // Start the automatic scrolling when the page loads
+        startAutoScroll();
+    </script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
+</body>
+</html>
